@@ -1,53 +1,3 @@
-
-# persian-app-review-feedback
-Persian app-review dataset: 1,877 Cafe Bazaar reviews labeled by feedback type (5 classes).
-LICENSE
-
-This repository combines material with different rights holders, so it has
-three parts.
-
-1. Annotations, guidelines and documentation
-   (the "label" column, annotation/, GUIDELINE.md, guidelines/, README.md)
-
-   Copyright (c) 2026 [Team members' names]
-
-   Licensed under the Creative Commons Attribution-NonCommercial 4.0
-   International license (CC BY-NC 4.0).
-   Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
-
-2. Code (scripts/)
-
-   MIT License
-
-   Copyright (c) 2026 [Team members' names]
-
-   Permission is hereby granted, free of charge, to any person obtaining a copy
-   of this software and associated documentation files (the "Software"), to deal
-   in the Software without restriction, including without limitation the rights
-   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-   copies of the Software, and to permit persons to whom the Software is
-   furnished to do so, subject to the following conditions:
-
-   The above copyright notice and this permission notice shall be included in
-   all copies or substantial portions of the Software.
-
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-   SOFTWARE.
-
-3. Review texts (the "comment" column)
-
-   The review texts were written by users of Cafe Bazaar. They remain the
-   property of their authors and are subject to Cafe Bazaar's terms. They are
-   included only for educational and research purposes, and this repository
-   grants no license to them. Do not use them commercially. Usernames were not
-   collected. If you are the author of a review and want it removed, contact
-   [contact e-mail].
-
 # Persian App Review Feedback Dataset
 
 1877 Persian user reviews of four Iranian apps (Eitaa, Tapsi, Snapp, Divar), taken from Cafe Bazaar and manually labeled by **feedback type** (not sentiment) into 5 classes: `bug`, `update_issue`, `monetization`, `praise`, `other`. The repository contains the full labeled data (natural class distribution, plus manually added reviews for under-represented classes) and a **class-balanced version** (1495 reviews, 299 per class). No train/validation/test split is provided; create splits before fine-tuning.
@@ -135,4 +85,4 @@ Columns of the data files (the JSON files hold a list of objects with the same f
 - Usernames were not collected. On request of an author, a review will be removed.
 
 ## Authors
-[Team members' names], course [course name]
+[Bahareh Bahaloo](@berelliom), [Alireza Mirzaagha](mirzaagha2003-ops)
