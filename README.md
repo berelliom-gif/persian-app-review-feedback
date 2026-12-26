@@ -85,4 +85,4 @@ Columns of the data files (the JSON files hold a list of objects with the same f
 - Usernames were not collected. On request of an author, a review will be removed.
 
 ## Authors
-[Bahareh Bahaloo](@berelliom), [Alireza Mirzaagha](mirzaagha2003-ops)
+[Bahareh Bahaloo](@berelliom), [Alireza Mirzaagha](@mirzaagha2003-ops)
